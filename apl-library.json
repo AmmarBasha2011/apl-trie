@@ -1,0 +1,20 @@
+{
+  "name": "trie",
+  "package": "trie",
+  "version": "1.0.0",
+  "title": "مكتبة trie — مكتبة trie للغة APL للغة APL",
+  "description": "مكتبة trie للغة APL. كلمات عربية للغة APL تلف حزمة trie.",
+  "entry": "trie_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "trie"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "trie"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-trie"
+}
