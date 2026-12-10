@@ -3,7 +3,7 @@
  "package": "trie",
  "version": "1.0.0",
  "title": "مكتبة trie للغة APL",
- "description": "مكتبة trie للغة APL. كلمات عربية للغة APL تلف حزمة trie.",
+ "description": "بناء أشجار تريّ الخاصة بإيثريوم بأسماء عربية: العقد والإثباتات.",
  "entry": "trie_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
